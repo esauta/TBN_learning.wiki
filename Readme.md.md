@@ -5,7 +5,7 @@ Copyright 2020 Code by **Elisabetta Sauta**
 
 "A Bayesian data fusion based approach for learning genome-wide transcriptional regulatory networks" is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. GNU General Public License for more details.
 
-You should have received a copy of the GNU General Public License along with "Matrix trifactorization for discovery of data similarity and association"
+You should have received a copy of the GNU General Public License along with "A Bayesian data fusion based approach for learning genome-wide transcriptional regulatory networks"
 
 If not, see http://www.gnu.org/licenses/.
 
